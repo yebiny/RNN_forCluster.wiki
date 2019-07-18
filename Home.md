@@ -1,4 +1,4 @@
-Welcome to the RNN_forCluster wiki!
+
 [[_TOC_]]
 # Introduction
 * Open heavy flavour allow studying the dynamical properties of QCD matter and degree of thermalization
